@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ধামশ্রেনী যুব সংগঠন</title>
+  <link rel="stylesheet" href="./style.css">
+
+  
+<!-- Font Awesome CDN (head এ বসাতে হবে) -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:sans-serif}
+    body{background:#0f172a;color:#fff}
+
+   
+
+   
+
+    section{padding:60px 40px}
+    h2.section-title{text-align:center;margin-bottom:40px;color:#38bdf8}
+
+    .about{max-width:800px;margin:auto;text-align:center}
+
+    .cards{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px
+    }
+    .card{
+      background:#1e293b;padding:20px;border-radius:15px;
+      transition:.3s
+    }
+    .card:hover{transform:translateY(-10px)}
+
+    .gallery{
+      display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+      gap:10px
+    }
+    .gallery div{
+      background:#334155;height:150px;border-radius:10px
+    }
+
+    .contact form{
+      max-width:500px;margin:auto;display:flex;flex-direction:column;gap:10px
+    }
+    input,textarea{
+      padding:10px;border:none;border-radius:8px
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+ 
+<nav class="navbar">
+  <div class="logo">ধামশ্রেনী যুব সংগঠন</div>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">হোম</a></li>
+    <li><a href="#about">আমাদের সম্পর্কে</a></li>
+    <li><a href="#activities">কার্যক্রম</a></li>
+    <li><a href="#gallery">গ্যালারি</a></li>
+    <li><a href="#contact">যোগাযোগ</a></li>
+    <li><a href="#join" class="join-btn">Join</a></li>
+  </ul>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content" id="typing-text">
+    <h1>স্বাগতম ধামশ্রেনী যুব সংগঠনে</h1>
+    <p>যুব সমাজের উন্নয়ন আমাদের লক্ষ্য</p>
+    <button>Join Now</button>
+  </div>
+</section>
+
+<section id="about">
+  <h2 class="section-title">আমাদের সম্পর্কে</h2>
+  <div class="about">
+    <p>ধামশ্রেনী যুব সংগঠন একটি সামাজিক সংগঠন যা যুব সমাজকে উন্নত করার জন্য কাজ করে। আমরা শিক্ষা, সামাজিক উন্নয়ন এবং মানবসেবায় নিয়োজিত।</p>
+  </div>
+</section>
+
+<section id="activities">
+  <h2 class="section-title">কার্যক্রম</h2>
+  <div class="cards">
+    <div class="card">📚 শিক্ষা কার্যক্রম</div>
+    <div class="card">🌳 পরিবেশ রক্ষা</div>
+    <div class="card">❤️ মানবসেবা</div>
+    <div class="card">⚽ ক্রীড়া আয়োজন</div>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2 class="section-title">গ্যালারি</h2>
+
+     <div class="gallery-container">
+    <div class="gallery-item"><img src="./img/korshed (1).png" alt=""></div>
+    <div class="gallery-item"><img src="./img/riyaj.jpeg" alt=""></div>
+    <div class="gallery-item"><img src="https://source.unsplash.com/600x400/?classroom" alt=""></div>
+    <div class="gallery-item"><img src="https://source.unsplash.com/600x400/?education" alt=""></div>
+    <div class="gallery-item"><img src="./img/nahid.png" alt=""></div>
+    <div class="gallery-item"><img src="https://source.unsplash.com/600x400/?study" alt=""></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2 class="section-title">যোগাযোগ</h2>
+  <form>
+    <input type="text" placeholder="আপনার নাম">
+    <input type="email" placeholder="ইমেইল">
+    <textarea rows="4" placeholder="বার্তা লিখুন"></textarea>
+     <button class="send-btn">পাঠান ➤</button>
+  </form>
+</section>
+
+<section id="join" style="text-align:center">
+  <h2 class="section-title">Join Us</h2>
+  <p>আমাদের সংগঠনে যোগ দিন এবং সমাজ পরিবর্তনে অংশ নিন</p>
+  <br>
+  <a href="#" class="btn">Join Now</a>
+</section>
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- About -->
+    <div class="footer-box">
+      <h3>ধামশ্রেনী যুব সংগঠন</h3>
+      <p>
+        আমরা সমাজ উন্নয়ন, শিক্ষা ও যুবদের দক্ষতা বৃদ্ধিতে কাজ করি।
+        একটি সুন্দর ভবিষ্যৎ গড়াই আমাদের লক্ষ্য।
+      </p>
+
+      <!-- Social Icons -->
+      <div class="social">
+        <a href="#" class="fb">
+          <i class="fa-brands fa-facebook-f"></i> Facebook
+        </a>
+
+        <a href="#" class="yt">
+          <i class="fa-brands fa-youtube"></i> YouTube
+        </a>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>যোগাযোগ</h3>
+      <p>📍 Dhamshreni, Ulipur, Kurigram</p>
+      <p>📞 01614132785</p>
+      <p>✉️ actionteam871@gmail.com</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 ধামশ্রেনী যুব সংগঠন | All Rights Reserved</p>
+  </div>
+</footer>
+
+
+
+<script>
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("active");
+}
+</script>
+
+
+</body>
+</html>
